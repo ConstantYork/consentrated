@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="FocusGuard app icon">
+  <defs>
+    <linearGradient id="fg-bg" x1="72" y1="36" x2="440" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#8fa4ff" />
+      <stop offset="0.52" stop-color="#6277c7" />
+      <stop offset="1" stop-color="#30456f" />
+    </linearGradient>
+    <radialGradient id="fg-glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(176 118) rotate(48) scale(330)">
+      <stop stop-color="#ffffff" stop-opacity="0.58" />
+      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.12" />
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#fg-bg)" />
+  <rect width="512" height="512" rx="112" fill="url(#fg-glow)" />
+  <path d="M256 104 370 148v88c0 82-46 138-114 174-68-36-114-92-114-174v-88l114-44Z" fill="#fff" opacity="0.96" />
+  <path d="M212 256l31 31 67-78" fill="none" stroke="#6277c7" stroke-width="34" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="256" cy="256" r="116" fill="none" stroke="#dfe6ff" stroke-width="18" opacity="0.85" />
+</svg>

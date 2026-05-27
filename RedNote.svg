@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="RedNote app icon">
+  <defs>
+    <linearGradient id="rednote-bg" x1="64" y1="32" x2="448" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ff6b7a" />
+      <stop offset="0.48" stop-color="#ff2442" />
+      <stop offset="1" stop-color="#c9142f" />
+    </linearGradient>
+    <radialGradient id="rednote-glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(158 112) rotate(53) scale(325)">
+      <stop stop-color="#ffffff" stop-opacity="0.54" />
+      <stop offset="0.46" stop-color="#ffffff" stop-opacity="0.08" />
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#rednote-bg)" />
+  <rect width="512" height="512" rx="112" fill="url(#rednote-glow)" />
+  <path d="M137 171c0-25 20-45 45-45h148c25 0 45 20 45 45v147c0 25-20 45-45 45H182c-25 0-45-20-45-45V171Z" fill="#fff" opacity="0.96" />
+  <path d="M184 188h145M184 242h145M184 296h92" stroke="#ff2442" stroke-width="32" stroke-linecap="round" />
+  <circle cx="344" cy="312" r="34" fill="#ff2442" />
+  <path d="M328 312l11 12 23-29" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

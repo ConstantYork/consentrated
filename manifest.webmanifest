@@ -1,0 +1,19 @@
+{
+  "name": "FocusGuard",
+  "short_name": "FocusGuard",
+  "description": "A digital wellbeing prototype for students who want to reduce phone overuse and stay focused.",
+  "start_url": "./prototype-web/",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f8ff",
+  "theme_color": "#6277c7",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "./FocusGuard.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
